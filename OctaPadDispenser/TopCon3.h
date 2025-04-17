@@ -1,0 +1,148 @@
+#pragma once
+
+#define TOPCON3_MULTI_OPEN	0
+#define TOPCON3_MAX_HEAD	4
+#define TOPCON3_HALF_HEAD   (TOPCON3_MAX_HEAD/2)
+#define TOPCON3_TOP_RETRY	3
+
+// Top Controller
+typedef enum _TOP_CTRL_PARA
+{
+	_TOP_SEAL_AG = 0,			// 0
+	_TOP_REMAINING_CHECK,
+	_TOP_VACUUM_CONTROL,
+	_TOP_SBC_REMAINING,
+	_TOP_CONTROL_RISING,
+	_TOP_CONTROL_FALLING,
+	_TOP_ENABLE_DISPENSER,
+	_TOP_STATIC_PRESSURE,
+	_TOP_DISPENSING_TIME,
+	_TOP_FULL_VACUUM,
+	_TOP_FLUID_ALARM,			// 10
+	_TOP_FULL_SB_TIME,
+	_TOP_EXH_BEFORE_SB,
+	_TOP_EXH_AFTER_SB,
+	_TOP_VACUUM_DEADZONE,
+	_TOP_VACUUM_CTRL_TIME,
+	_TOP_VACUUM_SET_TIME,
+	_TOP_VACUUM_ERR_TIME,
+	_TOP_EXH_ERR_TIME,
+	_TOP_PRESSURE_DIV,
+	_TOP_TIME_MUL,				// 20
+	_TOP_ERR_MASK,
+	_TOP_FLUID_CHECK_PRESSURE,
+	_TOP_RISINGTIME_AFTER_CHECK,
+	_TOP_FALLING_TIME,
+	_TOP_END_PRESSURE,
+	_TOP_GRAD,
+	_TOP_VV_TIME_FULL,
+	_TOP_VV_TIME_EMPTY,
+	_TOP_CORNER_PRESS,
+	_TOP_CORNER_FALLING_TIME,		// 30
+	_TOP_CORNER_RISING_TIME,
+	_TOP_CORNER_HOLDING_TIME,
+	_TOP_TEMP_EEE,
+	_TOP_STARTPRESSURE_TIME,
+	_TOP_SB_BEFORE_DISP,
+	_TOP_TEMP_HHH,
+	_TOP_TEMP_III,
+	_TOP_VAC_PRESSURE,
+	_TOP_SB_START_PRESSURE,
+	_TOP_LOW_VAC_PRESSURE,
+	_TOP_OPEN_DELAY_TIME,
+	_TOP_CORNER_PRESS2,
+	_TOP_CORNER_FALLING_TIME2,		
+	_TOP_CORNER_RISING_TIME2,
+	_TOP_CORNER_HOLDING_TIME2,	
+
+	_TOP_SCREWSOL_VAC_PRESSURE, // kylee 161227
+	_TOP_SCREW_VAC_TIME, // kylee 170209
+	_TOP_DRAW_TYPE, // kylee 170209
+	_TOP_SCREWSOL_FIRST_VAC_PRESSURE,	//ehji 170516
+	_TOP_SCREW_FIRST_VAC_TIME,			//ehji 170516
+	_TOP_DROP_BLOCK1_PRESSPERCENT,
+	_TOP_DROP_BLOCK2_PRESSPERCENT,
+	_TOP_DROP_BLOCK3_PRESSPERCENT,
+	_TOP_USE_DROP_BLOCK,
+	_TOP_RISE_BLOCK1_PRESSPERCENT,
+	_TOP_RISE_BLOCK2_PRESSPERCENT,
+	_TOP_RISE_BLOCK3_PRESSPERCENT,
+	_TOP_USE_RISE_BLOCK,
+	_TOP_START_BLOCK1_PRESSPERCENT,
+	_TOP_START_BLOCK2_PRESSPERCENT,
+	_TOP_START_BLOCK3_PRESSPERCENT,
+
+	_TOP_CORNER_PRESS3,
+	_TOP_CORNER_FALLING_TIME3,		
+	_TOP_CORNER_RISING_TIME3,
+	_TOP_CORNER_HOLDING_TIME3,
+	_TOP_CORNER_PRESS4,
+	_TOP_CORNER_FALLING_TIME4,		
+	_TOP_CORNER_RISING_TIME4,
+	_TOP_CORNER_HOLDING_TIME4,
+	_TOP_CORNER_PRESS5,
+	_TOP_CORNER_FALLING_TIME5,		
+	_TOP_CORNER_RISING_TIME5,
+	_TOP_CORNER_HOLDING_TIME5,
+	_TOP_CORNER_PRESS6,
+	_TOP_CORNER_FALLING_TIME6,		
+	_TOP_CORNER_RISING_TIME6,
+	_TOP_CORNER_HOLDING_TIME6,
+
+	_MAX_TOP_PARAM
+} TOP_CTRL_PARA;
+
+typedef enum _TOP_ERROR_ID
+{
+	TOP_DISCONNECT = 0,
+	TOP_OK,
+	TOP_CALL_PRES_OVER,
+	TOP_SET_PRES_WRONG,
+	TOP_MAX_TOP_ERROR_ID
+} TOP_ERROR_ID;
+
+
+#include "./TOPCON3/Interface.h"   // Single Open
+#include "./TOPCON3/TcpManager.h"  // Multi Open
+
+class CTopCon3
+{
+public:
+	CTopCon3(void);
+	~CTopCon3(void);
+
+
+protected:
+	DWORD		m_dwSocketState[TOPCON3_MAX_HEAD];
+
+	#if TOPCON3_MULTI_OPEN
+		CTcpManager m_Inter;
+	#else
+		CInterface m_Inter;
+	#endif
+	CURRSTATE	m_CurrState;
+	PARAM_EX	m_CurrParam;
+
+public:
+	bool TopErrorReset(int m_nTopID);
+	bool MakeTCPSocket(int m_nTopNo);
+	bool MakeTCPSocketByIP(int m_nHeadID);
+	bool ReconnectTCPSocket(int m_nTopID);
+	bool ReconnectTCPBrokenSocket(int m_nHeadID);
+	bool GetTopProgram(int m_nTopID, WORD Channel, LPINT pParam);
+	bool SetTopProgram(int m_nTopID, WORD Channel, LPLONG Param);
+	bool SetTopParameter(int m_nTopID, WORD Channel, LPINT Param);
+	bool SaveTopProgram(int m_nTopID, WORD Channel);
+	bool UpdateOverlapCornerInfo(int m_nTopID, WORD Channel, int m_nMode);
+	bool UpdateTopProgram(int m_nTopID, WORD Channel);
+	bool LoadTopProgram(int m_nTopID, WORD Channel);
+	bool SetSampling(int m_nTopID);
+	int LoadChannel(int m_nTopID, WORD Channel);
+	int GetTopState(int m_nTopID);
+	bool ResetCounter(int m_nTopID);
+	bool GetTopParameter(int m_nTopID);
+	int GetTopChannel(int m_nTopID);
+	bool TopZeroSet(int m_nTopID);
+	bool OnSetCondition(int m_nTopID);
+	int GetTopPressure(int m_nTopID);
+};

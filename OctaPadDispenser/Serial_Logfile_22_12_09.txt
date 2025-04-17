@@ -1,0 +1,3 @@
+[10:41:03]CRs232CB::OpenPort(//./COM1) CreatFile failed. (GetLastError() 2)
+[10:50:14]CRs232CB::OpenPort(//./COM1) CreatFile failed. (GetLastError() 2)
+[13:57:59]CRs232CB::OpenPort(//./COM1) CreatFile failed. (GetLastError() 2)

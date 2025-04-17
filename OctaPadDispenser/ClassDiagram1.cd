@@ -1,0 +1,690 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CAboutDlg" Collapsed="true">
+    <Position X="23" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAABAAhBAAAAAAAAAAAAAAQAAAAAAAAA=</HashCode>
+      <FileName>OctaPadDispenser.cpp</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CItemData" Collapsed="true">
+    <Position X="23" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAIAAAAAAEAQAAAAAEAAAAAABAAAAAAAAAAAA=</HashCode>
+      <FileName>Control_ETC\Control_ReportCtrl\ReportCtrl.cpp</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="COctaPadDispenserApp" Collapsed="true">
+    <Position X="28.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAAAAAAAAgBAAAAAAAAAAAQAAAABAAAAAAA=</HashCode>
+      <FileName>OctaPadDispenser.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="COctaPadDispenserDoc" Collapsed="true">
+    <Position X="30" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AECEACgAwAIIAAAACgBAgAABADAgAgAQEICAACAgAAE=</HashCode>
+      <FileName>OctaPadDispenserDoc.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="COctaPadDispenserView" Collapsed="true">
+    <Position X="31.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>HQClnZN0SAQQQcQCWrxQpQYI2FQKcgcQ/UwUIgECOgk=</HashCode>
+      <FileName>OctaPadDispenserView.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDevice_Cam_LED" Collapsed="true">
+    <Position X="33.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QEAAQAAAAAACAAAAAAAAABBACAAEAAAQAAAAAAAAACA=</HashCode>
+      <FileName>Device_Cam_LED_GL.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDevice_Comm" Collapsed="true">
+    <Position X="23" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAAQAAAgAQAAggEBAAAAAACAAAQAQCAAAAAgA=</HashCode>
+      <FileName>Device_Comm.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDevice_Comm_Laser" Collapsed="true">
+    <Position X="24.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAAAAAAAAAAAIAAAABEAgAAAQAAAEAAAAAIAA=</HashCode>
+      <FileName>Device_Comm_Laser_IL.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDevice_DIO" Collapsed="true">
+    <Position X="26.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEgAAAJQAAEAQAIAAAAQoAAAEAAgAAAAAQAACBAAA=</HashCode>
+      <FileName>Device_DIO.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDevice_Motion" Collapsed="true">
+    <Position X="28.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAISEwSAQBBQiUEQNoBgaAAEQBQZUlAokIIBgLGEIhA=</HashCode>
+      <FileName>Device_Motion.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDevice_Motion_AJIN" Collapsed="true">
+    <Position X="30" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>iAA2IxSEQSAAgAEYMoNCJICESBAIEBA4EsIiQSEMIhg=</HashCode>
+      <FileName>Device_Motion_AJIN_RM.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDevice_Part" Collapsed="true">
+    <Position X="31.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>UAACIAAADQwEUBAQQAJAAEMCBCAAKAAgoIEIRAggSIQ=</HashCode>
+      <FileName>Device_Part.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDevice_UserData" Collapsed="true">
+    <Position X="33.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAQAAkIAAAQFCAIAAAECQIAAAAAgAABBAgAAAAA=</HashCode>
+      <FileName>Device_UserData.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_FileLaserInfo" Collapsed="true">
+    <Position X="23" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEIAAAEAQABAAAAAAhBAAgAQABAQAAAAEIAEAAAAAAA=</HashCode>
+      <FileName>Dlg_FileLaserInfo.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_FileMechTeaching" Collapsed="true">
+    <Position X="24.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAgIAFoSABABAhAwjNsIgAAZBAAACDCUIYE2AACAAA=</HashCode>
+      <FileName>Dlg_FileMechTeaching.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_FileRecipeChange" Collapsed="true">
+    <Position X="26.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ECoIBQECTAAAABAQAhBANgAAAFAAAAEBMAoEAlIAAAA=</HashCode>
+      <FileName>Dlg_FileRecipeChange.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_FileRecipeDraw" Collapsed="true">
+    <Position X="28.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>oAEAAAEQQABiIAgABhBEAhiAATBAABAAEIAEAAAFgAA=</HashCode>
+      <FileName>Dlg_FileRecipeDraw.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_FileRecipeDrawDataInput" Collapsed="true">
+    <Position X="30" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAMAAEQQAAAAAgAAjBEAAACABAAAAKAEAAEiAAAAAA=</HashCode>
+      <FileName>Dlg_FileRecipeDrawDataInput.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_HandlerAlarmSetting" Collapsed="true">
+    <Position X="31.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QQQCEoEiYYBCDiwYUhBCggRDhhqYkQUQMYQWCXAQekQ=</HashCode>
+      <FileName>Dlg_HandlerAlarmSetting.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_HandlerAlignMonitor" Collapsed="true">
+    <Position X="33.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAQgNgAAgAghBAAoEAYDQMhCFAEwgAIAgACAA=</HashCode>
+      <FileName>Dlg_HandlerAlignMonitor.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_HandlerHandlerDispSetting" Collapsed="true">
+    <Position X="23" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAwDEzTAVBBBkCYpBAOhFAIBYQJABBUIAEiJBSCME=</HashCode>
+      <FileName>Dlg_HandlerHandlerDispSetting.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_HandlerHandlerEasyDIOControl" Collapsed="true">
+    <Position X="24.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAQAMAQABAAAAAApBAAAAAIBAACAAAEgAACIAAAAA=</HashCode>
+      <FileName>Dlg_HandlerHandlerEasyDIOControl.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_HandlerHandlerEasySetting" Collapsed="true">
+    <Position X="26.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ChFkEgFCzYBM+EoYEpRj+wMjebaI0yABn+DkAQYYKIE=</HashCode>
+      <FileName>Dlg_HandlerHandlerEasySetting.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Dlg_Jog" Collapsed="true">
+    <Position X="28.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAwAANEQAlAAAsAA5xAChAEBxAAgEiBGgABAMAADQA=</HashCode>
+      <FileName>Dlg_Jog.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_TestVisionAlign_Top" Collapsed="true">
+    <Position X="28.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACIAQEAQAAAAwiACxBAAgAEABAACkAEkAAEAgCAAAA=</HashCode>
+      <FileName>Dlg_TestVisionAlign_Top.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CDlg_Tray_Display" Collapsed="true">
+    <Position X="30" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAFQQABACAIAApBAAhAJABAAAAQAOBABAAAFIAA=</HashCode>
+      <FileName>Dlg_Tray_Display.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CGraphic_Cam_Overlay" Collapsed="true">
+    <Position X="31.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ISCICBBAwkAABAEkAsBCAgAACBNCAAIAEIAAAEAQXAA=</HashCode>
+      <FileName>Graphic_Cam_Overlay.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CMainFrame" Collapsed="true">
+    <Position X="24.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QEQAAAAAQgAAAAAACgBIiAAAgBAABgAgEAIAAIAAIEA=</HashCode>
+      <FileName>MainFrm.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CGrid_teach" Collapsed="true">
+    <Position X="33.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>7KGhLjsjZdBvcPVs6veB+EH/6pzDLs1E2Xe1IHNddzA=</HashCode>
+      <FileName>msflexgrid.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CProcessDisp" Collapsed="true">
+    <Position X="28.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAQLABAAAABACAAAAAwAggACKKBAG4EAiEEAgBAAEEA=</HashCode>
+      <FileName>ProcessDisp.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CProcessExternal" Collapsed="true">
+    <Position X="30" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABACAAAAAAAAAACAAAACACAAAQAAAEBAAgAgAAA=</HashCode>
+      <FileName>ProcessExternal.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CProcessMain" Collapsed="true">
+    <Position X="31.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAgDAAAQAAAAAAAECAAAACICAABQQAAPAAgAAABAA=</HashCode>
+      <FileName>ProcessMain.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CQueue" Collapsed="true">
+    <Position X="33.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAAAAAAICEAAAAAAIAAAACAAAAAAAAAQBAAEA=</HashCode>
+      <FileName>Device_Com\Queue.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CBtnEnh" Collapsed="true">
+    <Position X="24.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>b9r/uze/++7/uv1//+/O//3///17v/v7/+/9mf/f//0=</HashCode>
+      <FileName>Control_ETC\3DBtnEnh\BtnEnh.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CCellsManager" Collapsed="true">
+    <Position X="26.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CQSAFAEQBAAIIAgYgMQAkAABQhAmAhEDAIEABAcVEGk=</HashCode>
+      <FileName>Control_ETC\3DBtnEnh\cellsmanager.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="COleFont" Collapsed="true">
+    <Position X="26.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIIACIAACAAAAACBEAAMAAAAIAAAAKAIAAAAQEAABAA=</HashCode>
+      <FileName>Control_ETC\3DBtnEnh\font.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CSurfaceColor" Collapsed="true">
+    <Position X="23" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAgAAAAAQAAABAAAAgAAAAAAAACAAAoAAAAAAAA=</HashCode>
+      <FileName>Control_ETC\3DBtnEnh\surfacecolor.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CTextDescriptor" Collapsed="true">
+    <Position X="24.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QEQEOoYIAAAIAEAMBIAAQCACYYgBECAAQaCQggkIUAA=</HashCode>
+      <FileName>Control_ETC\3DBtnEnh\textdescriptor.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CTexture" Collapsed="true">
+    <Position X="26.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAgAAAMAAAAgAAAAAAAAAAACAADgAAAAgAAAAAAAA=</HashCode>
+      <FileName>Control_ETC\3DBtnEnh\texture.h</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Struct Name="tagTHREADPARAM" Collapsed="true">
+    <Position X="20.5" Y="17.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAQQAAAAAAAAAA=</HashCode>
+      <FileName>ProcessDisp.cpp</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="ROWINFO" Collapsed="true">
+    <Position X="23" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAgAAAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAAAA=</HashCode>
+      <FileName>Control_ETC\Control_ReportCtrl\ReportCtrl.cpp</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_LASER_JUDGEMENT_RESULT" Collapsed="true">
+    <Position X="20.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAAACAABAAACAAAAAAACAAAAAIAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_VISION_ALIGN_RESULT" Collapsed="true">
+    <Position X="20.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAAIAAAAAQAgAEAAAAAAEIIBCAAQAAIIAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_SYSTEM_SETTING" Collapsed="true">
+    <Position X="16.5" Y="22.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAADAAwAIAAAAAAAAAAAAAAEAAAAAAAAAAAABAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_PROCESS_TEACH" Collapsed="true">
+    <Position X="12.5" Y="22.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAACIDByBBgECAEAgAAAUEGEMIAQBAAFgACAADFACCA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_SYSTEM_OPTION" Collapsed="true">
+    <Position X="8.5" Y="22.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAgAAAAEAAAAAAAAAAAAAAgAAABAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_TESTER_RECIPE_HEAD_POINT_LIST" Collapsed="true">
+    <Position X="4.5" Y="22.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAEgIAAAAAAIAAAAAAAAQAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_TESTER_RECIPE_HEAD_LINE_LIST" Collapsed="true">
+    <Position X="0.5" Y="22.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAEQAAQBAAAAAAAAAAAAAYAEAAAAACAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_TESTER_RECIPE_HEAD_CIRCLE_LIST" Collapsed="true">
+    <Position X="16.5" Y="17.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQAAQBAAAAAAAAAAAAAAAAAAAAAAAAIAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_TESTER_RECIPE_HEAD" Collapsed="true">
+    <Position X="16.5" Y="12.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgABAAAYEAAkAAAAAAIAAIAQAAAAACAAAAIAAAIA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_TESTER_RECIPE_TRAY" Collapsed="true">
+    <Position X="16.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAgAhAAAAAAAAAAAAAIAAAAIAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_TESTER_RECIPE" Collapsed="true">
+    <Position X="16.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAABAAAAAAAAAAEQAAAIAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_CM_TEST_DATA" Collapsed="true">
+    <Position X="12.5" Y="17.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAAAAAAAAADAAAAAAAAAAIBAAAAAgAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_MOTOR_HX_TEACH" Collapsed="true">
+    <Position X="8.5" Y="17.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ICAAAgSABAAAggAECAAAAIRAAABCAAAAAQAAAAAAQEI=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_MOTOR_HY_TEACH" Collapsed="true">
+    <Position X="4.5" Y="17.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ICAAAgSABAAAggAECAAAAIRAAABCAAAAAQAAAAAAQAI=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_MOTOR_HZ_TEACH" Collapsed="true">
+    <Position X="0.5" Y="17.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>oCAAAwSABAAAEAAECAAAAABEAAAAAIAACQAAAAAAQMI=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_DEVICE_SETTING" Collapsed="true">
+    <Position X="12.5" Y="12.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAQAAAACAAAAAAAAAAAACAIAAAIAAACAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_MOTOR_HX_PARA" Collapsed="true">
+    <Position X="12.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAAAACCAEgAAhgAAAAEIkAAAAAAAAgAAAAIAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_MOTOR_HY_PARA" Collapsed="true">
+    <Position X="12.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAAAACCAEgAAhgAAAAEIkAAAAAAAAgAAAAIAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_MOTOR_HZ_PARA" Collapsed="true">
+    <Position X="8.5" Y="12.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAAAACCAEgAAhgAAAAEIkAAQAAAAAgAAAAIAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_ALARM_MODE" Collapsed="true">
+    <Position X="4.5" Y="12.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QBAkAAKAAEgAIAQAYKAgQQUUYaiIdUmwkgAgEAEIABA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_TESTER_TEACH" Collapsed="true">
+    <Position X="8.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAAAAAAAAQAAAAAAAAABAAAAAAAAAAAAAAAIg=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_COMM_SET_AJIN_FIRST" Collapsed="true">
+    <Position X="0.5" Y="12.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAAAIAAAAAAAgAAAAAAEAAAAAIAACAAAAQAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_COMM_SET_AJIN_SECOND" Collapsed="true">
+    <Position X="8.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAAAIAAAAAAAgAAAAAAEAAAAAIAACAAAAQAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="__unnamed_00c0_1" Collapsed="true">
+    <Position X="4.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAAAAAAAAAAAAAAAAAEAIAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_IO_LIST" Collapsed="true">
+    <Position X="4.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAEAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="__unnamed_00c0_2" Collapsed="true">
+    <Position X="0.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAIAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="_INPUT_DATA" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAEIAAAAgAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Graphic_Cam_Overlay.h</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Typedef Name="THREADPARAM" Collapsed="true">
+    <Position X="20.5" Y="15.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ProcessDisp.cpp</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TEST_STEP" Collapsed="true">
+    <Position X="20.5" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStep.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="LASER_JUDGEMENT_RESULT" Collapsed="true">
+    <Position X="20.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="ALIGN_RESULT" Collapsed="true">
+    <Position X="20.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="SYSTEM_SETTING" Collapsed="true">
+    <Position X="16.5" Y="20.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="PROCESS_TEACH" Collapsed="true">
+    <Position X="12.5" Y="20.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="SYSTEM_OPTION" Collapsed="true">
+    <Position X="8.5" Y="20.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TESTER_RECIPE_HEAD_POINT_LIST" Collapsed="true">
+    <Position X="4.5" Y="20.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TESTER_RECIPE_HEAD_LINE_LIST" Collapsed="true">
+    <Position X="0.5" Y="20.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TESTER_RECIPE_HEAD_CIRCLE_LIST" Collapsed="true">
+    <Position X="16.5" Y="15.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TESTER_RECIPE_HEAD" Collapsed="true">
+    <Position X="16.5" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TESTER_RECIPE_TRAY" Collapsed="true">
+    <Position X="16.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TESTER_RECIPE" Collapsed="true">
+    <Position X="16.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="CM_TEST_DATA" Collapsed="true">
+    <Position X="12.5" Y="15.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="MOTOR_HX_TEACH" Collapsed="true">
+    <Position X="8.5" Y="15.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="MOTOR_HY_TEACH" Collapsed="true">
+    <Position X="4.5" Y="15.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="MOTOR_HZ_TEACH" Collapsed="true">
+    <Position X="0.5" Y="15.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="DEVICE_SETTING" Collapsed="true">
+    <Position X="12.5" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="MOTOR_HX_PARA" Collapsed="true">
+    <Position X="12.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="MOTOR_HY_PARA" Collapsed="true">
+    <Position X="12.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="MOTOR_HZ_PARA" Collapsed="true">
+    <Position X="8.5" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="ALARM_MODE" Collapsed="true">
+    <Position X="4.5" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="TESTER_TEACH" Collapsed="true">
+    <Position X="8.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="COMM_SET_ACS_FIRST" Collapsed="true">
+    <Position X="0.5" Y="10.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="COMM_SET_ACS_SECOND" Collapsed="true">
+    <Position X="8.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="COMM_AJIN_CONNECTION_DESC" Collapsed="true">
+    <Position X="4.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="IO_LIST" Collapsed="true">
+    <Position X="4.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="THREADDATA" Collapsed="true">
+    <Position X="0.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DefStruct.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Typedef Name="INPUT_DATA" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Graphic_Cam_Overlay.h</FileName>
+    </TypeIdentifier>
+  </Typedef>
+  <Enum Name="_TEST_STEP" Collapsed="true">
+    <Position X="20.5" Y="12.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAhQokOJA9Dhb1JEFABCgAACAIC0ACCwAAALgRAigg=</HashCode>
+      <FileName>DefStep.h</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="맑은 고딕" Size="9" />
+</ClassDiagram>

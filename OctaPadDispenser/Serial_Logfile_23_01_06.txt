@@ -1,0 +1,1 @@
+[00:52:47]CRs232CB::OpenPort(//./COM4) CreatFile failed. (GetLastError() 2)
